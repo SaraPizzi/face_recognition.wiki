@@ -1,4 +1,4 @@
-How to setup your Face Recognition System correctly
+## How to setup your Face Recognition System correctly
 # **Requirements**
 * GPUs that support CUDA platform
 * NVIDIA CUDA 9.0

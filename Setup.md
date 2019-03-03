@@ -5,3 +5,7 @@ How to setup your Face Recognition System correctly
 * Python 3.6
 * CMake 3.12.2
 
+## Python Libraries
+
+
+

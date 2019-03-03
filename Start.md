@@ -16,4 +16,4 @@ Insert name of id and press `store` to compute features extraction and saving th
 _Take care about size of_ `id.txt` _and_ `gallery.txt`_, wrong match causes exception during recognition_.
 ***
 ## Start your Application
-After filling your gallery, save your video into > `./face_recognition/Media`
+After filling your gallery, save your video into > `./face_recognition/Media`, then run `start_application.py`.

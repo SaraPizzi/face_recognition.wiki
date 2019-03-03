@@ -8,3 +8,5 @@ Oxford VGGFace Implementation using Keras Functional Framework v2+
 ## Licence
 * Check Oxford Webpage for the license of the original models.
 * The code that provided in this project is under MIT License.
+## Projects
+* https://github.com/rcmalli/keras-vggface

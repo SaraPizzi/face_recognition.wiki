@@ -4,7 +4,6 @@ How to setup your Face Recognition System correctly
 * NVIDIA CUDA 9.0
 * Python 3.6
 * CMake 3.12.2
-
 ## **Python Libraries**
 * Keras > [2.2.2]
 * dlib > [19.8.1]

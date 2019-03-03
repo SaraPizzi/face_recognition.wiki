@@ -1,3 +1,4 @@
+Welcome to the face_recognition wiki!
 ## keras-vggface
 Oxford VGGFace Implementation using Keras Functional Framework v2+
 * Models are converted from original caffe networks.
